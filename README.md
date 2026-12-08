@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Trustline is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://trustline.app
+Trustline provides an e‑signature platform designed for AI agents, enabling contracts to be signed via MCP or REST APIs. The service lets agents send contracts, have clients sign on their phones, and receive signed PDFs with a full audit trail. Pricing starts at $9 per month with a free trial and no per‑document fees, targeting developers who need seamless electronic signatures for automated workflows.
+
+**Areas:** e-signature · AI agents · MCP · REST API · digital contracts
+
+## Trustline on APIs.io
+
+Everything profiled for Trustline is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trustline-app/](https://apis.io/providers/trustline-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [Trustline Account API](https://apis.io/apis/trustline-app/trustline-app-account-api/) — Read the plan and sending status of the account behind the key.
+- [Trustline Documents API](https://apis.io/apis/trustline-app/trustline-app-documents-api/) — Create, send, track, remind, void and download documents.
+- [Trustline Ops API](https://apis.io/apis/trustline-app/trustline-app-ops-api/) — Every operation by name, the same set the MCP tools and the CLI run.
+- [Trustline Sign Up API](https://apis.io/apis/trustline-app/trustline-app-sign-up-api/) — Start an account from an email address; a person approves by email.
+- [Trustline Templates API](https://apis.io/apis/trustline-app/trustline-app-templates-api/) — Save a document as a reusable template and send from it.
+- [Trustline Webhooks API](https://apis.io/apis/trustline-app/trustline-app-webhooks-api/) — Register endpoints that receive signed event deliveries.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Trustline App Webhooks](https://apis.io/asyncapis/trustline-app/trustline-app-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Trustline Agentic Access](https://apis.io/agentic-access/trustline-app/trustline-app-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Trustline App Context](https://apis.io/jsonld/trustline-app/trustline-app-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Trustline API Rules](https://apis.io/rules/trustline-app/trustline-app-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Trustline Authentication](https://apis.io/security/trustline-app/trustline-app-authentication/)
+- [Trustline Domain Security](https://apis.io/security/trustline-app/trustline-app-domain-security/)
+- [Trustline Vulnerability Disclosure](https://apis.io/security/trustline-app/trustline-app-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Trustline Plans Pricing](https://apis.io/plans/trustline-app/trustline-app-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://trustline.app)
+- [Documentation](https://trustline.app/docs)
+- [Getting started](https://trustline.app/docs/agents)
+- [API reference](https://trustline.app/openapi.json)
+- [Pricing](https://trustline.app/pricing)
+- [Changelog](https://trustline.app/changelog)
+- [Blog](https://trustline.app/blog)
+- [Security](https://trustline.app/security)
+- [Terms of service](https://trustline.app/terms)
+- [Privacy policy](https://trustline.app/privacy)
+
+## API Evangelist rating
+
+**Kin Score 61.1** — strong · rubric 0.30.0 · scored 2026-12-08
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 59.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 56.4 |
+| Access clarity | 59.1 |
+
+**Agent readiness 60.7** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trustline-app/](https://apis.io/providers/trustline-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Trustline: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/trustline-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
